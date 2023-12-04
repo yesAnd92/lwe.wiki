@@ -18,7 +18,7 @@ lwe pdfm out.pdf in1.pdf,in2.jpg,*.png,in3.pdf ...
 ***
 
 #### pdfc 从PDF中截取指定的页
-按照指定的文件顺序，将多个PDF、图片文件合并成一个PDF文件
+按照指定的页码，从PDF中截取对应的页生成PDF文件
 
 使用方式：
 ```text
